@@ -1,17 +1,8 @@
-## all in one
-Special K + gamepad prompts + zmod + xidi 
-## Special K
-https://github.com/SpecialKO/SpecialK
-## gamepad prompts
-https://steamcommunity.com/sharedfiles/filedetails/?id=2082941826
+ ## 357wMTweaks
+https://www.bilibili.com/video/BV1bNsS6JECH/
 ## zmod
 https://github.com/Fragonite/zmod
 ## Xidi
 https://github.com/samuelgr/Xidi
-## XInput Plus
-https://0dd14lab.net/
-![image](https://github.com/Hoessimp/DW8XCE_Gamepad_FIX/blob/main/001.png)
 # Xbox 360 controller prompts
 https://steamcommunity.com/sharedfiles/filedetails/?id=3324691800
-## Reshade
-https://www.nexusmods.com/dynastywarriors8/mods/5
